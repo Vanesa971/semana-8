@@ -1,0 +1,13 @@
+Qué información muestra cada comando:
+Los comandos del sistema permiten ver información importante como 
+el uso de memoria (free), el espacio en disco (df -h), los procesos en 
+ejecución (top) y la información del sistema operativo (uname -a). 
+Cada uno ayuda a conocer el estado actual del servidor.
+
+Por qué es útil conocer información del sistema cuando se administra un 
+servidor:
+Es útil porque permite monitorear el rendimiento, detectar posibles 
+fallas y tomar decisiones a tiempo. Con esta información se pueden 
+prevenir caídas del sistema, optimizar recursos y garantizar que las 
+aplicaciones funcionen correctamente. Además, ayuda a mantener la 
+seguridad y estabilidad del servidor.

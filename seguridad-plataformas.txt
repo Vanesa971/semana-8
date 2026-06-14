@@ -1,0 +1,7 @@
+Prácticas de seguridad en una plataforma digital comunitaria:
+
+ Verificar la identidad de los usuarios antes de permitir el acceso.
+ Actualizar periódicamente el sistema y sus componentes.
+ Realizar copias de seguridad de la información almacenada.
+ Utilizar autenticación de dos factores (2FA).
+ Monitorear actividades sospechosas dentro de la plataforma.
